@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title id="main-title">AllYouNeed Free — Everything You Need. Absolutely Free.</title>
+    <meta name="description" content="Discover a vast library of professional courses, full software, games, AI tools, and exclusive assets. Everything you need, absolutely free. Download now!">
+    <meta name="keywords" content="free courses, free software, free games, AI tools, design assets, ebooks, programming courses, free Photoshop, free PC games, free download, educational resources, computer software, mobile apps, programming assets, game assets, creative assets, trading, artificial intelligence, دورات مجانية، برامج كاملة، ألعاب مجانية، أدوات AI، أصول تصميم، كتب إلكترونية، كورسات برمجة، فوتوشوب مجاني، العاب كمبيوتر مجانية">
+    <meta name="author" content="AllYouNeed Free">
+    <meta property="og:title" content="AllYouNeed Free - Everything You Need. Absolutely Free.">
+    <meta property="og:description" content="Discover a vast library of professional courses, full software, games, AI tools, and exclusive assets. Everything you need, absolutely free.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.yourwebsite.com">
+    <meta property="og:image" content="https://placehold.co/1200x630/1e88e5/ffffff?text=AllYouNeed+Free">
+    <link rel="canonical" href="https://www.yourwebsite.com">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark text-gray-800 dark:bg-[#0d1117] dark:text-gray-200">
+    <header class="bg-[#1e88e5] text-white p-6 flex justify-between items-center sticky top-0 z-50 shadow-lg">
+        <a href="#page=tab&tab=home" id="logo-link" class="font-bold text-2xl">AllYouNeed Free</a>
+        <nav>
+            <div class="flex space-x-6">
+                <a href="#page=tab&tab=home" class="tab-button p-2 font-semibold border-b-2 border-transparent text-gray-200 hover:text-white" data-tab="home">Home</a>
+                <a href="#page=tab&tab=courses" class="tab-button p-2 font-semibold border-b-2 border-transparent text-gray-200 hover:text-white" data-tab="courses">Courses</a>
+                <a href="#page=tab&tab=software" class="tab-button p-2 font-semibold border-b-2 border-transparent text-gray-200 hover:text-white" data-tab="software">Software</a>
+                <a href="#page=tab&tab=games" class="tab-button p-2 font-semibold border-b-2 border-transparent text-gray-200 hover:text-white" data-tab="games">Games</a>
+                <a href="#page=tab&tab=assets" class="tab-button p-2 font-semibold border-b-2 border-transparent text-gray-200 hover:text-white" data-tab="assets">Assets</a>
+                <a href="#page=tab&tab=ai" class="tab-button p-2 font-semibold border-b-2 border-transparent text-gray-200 hover:text-white" data-tab="ai">AI</a>
+                <a href="#page=tab&tab=books" class="tab-button p-2 font-semibold border-b-2 border-transparent text-gray-200 hover:text-white" data-tab="books">Books</a>
+            </div>
+        </nav>
+        <button id="themeToggle" class="p-2 rounded bg-white bg-opacity-20">
+            <span id="sunIcon" class="hidden">☀️</span>
+            <span id="moonIcon">🌙</span>
+        </button>
+    </header>
+
+    <div id="main-content-wrapper" class="relative min-h-screen pb-20 transition-all duration-500">
+        <div class="content-overlay"></div>
+        <div id="content-display-wrapper" class="relative z-10">
+            <div id="main-content" class="container mx-auto px-4 py-8 max-w-5xl">
+                <div id="content-container" class="relative overflow-hidden rounded-xl shadow-lg transition-all duration-500">
+                    <section id="content-hub" class="relative z-10 p-8">
+                        <div class="p-4 bg-white dark:bg-[#1f242b] rounded-xl shadow-md mb-8">
+                            <input type="text" id="searchInput" placeholder="Search for content..." class="w-full px-4 py-3 border border-gray-300 dark:border-gray-600 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 text-base" />
+                        </div>
+                        <div id="loading" class="text-center text-gray-500 p-4 hidden">Loading content...</div>
+                        <div id="home" class="tab-content grid sm:grid-cols-2 lg:grid-cols-3 gap-8"></div>
+                        <div id="courses" class="tab-content hidden grid sm:grid-cols-2 lg:grid-cols-3 gap-8"></div>
+                        <div id="software" class="tab-content hidden">
+                            <div class="flex justify-center border-b mb-6 flex-wrap space-x-4 md:space-x-8">
+                                <a href="#page=tab&tab=software&subtab=pc" class="subtab-button text-md font-semibold py-2 px-4 border-b-2 border-transparent text-gray-500 hover:text-blue-600 transition-colors duration-300" data-tab-id="software" data-subtab="pc">PC Software</a>
+                                <a href="#page=tab&tab=software&subtab=mobile" class="subtab-button text-gray-500 text-md font-semibold py-2 px-4 border-b-2 border-transparent hover:text-blue-600 transition-colors duration-300" data-tab-id="software" data-subtab="mobile">Mobile Apps</a>
+                            </div>
+                            <div id="software-pc-content" class="subtab-content grid sm:grid-cols-2 lg:grid-cols-3 gap-8"></div>
+                            <div id="software-mobile-content" class="subtab-content hidden grid sm:grid-cols-2 lg:grid-cols-3 gap-8"></div>
+                        </div>
+                        <div id="games" class="tab-content hidden">
+                            <div class="flex justify-center border-b mb-6 flex-wrap space-x-4 md:space-x-8">
+                                <a href="#page=tab&tab=games&subtab=pc" class="subtab-button text-md font-semibold py-2 px-4 border-b-2 border-transparent text-gray-500 hover:text-blue-600 transition-colors duration-300" data-tab-id="games" data-subtab="pc">PC Games</a>
+                                <a href="#page=tab&tab=games&subtab=mobile" class="subtab-button text-gray-500 text-md font-semibold py-2 px-6 border-b-2 border-transparent hover:text-blue-600 transition-colors duration-300" data-tab-id="games" data-subtab="mobile">Mobile Games</a>
+                            </div>
+                            <div id="games-pc-content" class="subtab-content grid sm:grid-cols-2 lg:grid-cols-3 gap-8"></div>
+                            <div id="games-mobile-content" class="subtab-content hidden grid sm:grid-cols-2 lg:grid-cols-3 gap-8"></div>
+                        </div>
+                        <div id="assets" class="tab-content hidden">
+                            <div class="flex justify-center border-b mb-6 flex-wrap space-x-4 md:space-x-8">
+                                <a href="#page=tab&tab=assets&subtab=programming" class="subtab-button text-md font-semibold py-2 px-4 border-b-2 border-transparent text-gray-500 hover:text-blue-600 transition-colors duration-300" data-tab-id="assets" data-subtab="programming">Programming Assets</a>
+                                <a href="#page=tab&tab=assets&subtab=gaming" class="subtab-button text-gray-500 text-md font-semibold py-2 px-4 border-b-2 border-transparent hover:text-blue-600 transition-colors duration-300" data-tab-id="assets" data-subtab="gaming">Gaming Assets</a>
+                                <a href="#page=tab&tab=assets&subtab=creative" class="subtab-button text-gray-500 text-md font-semibold py-2 px-4 border-b-2 border-transparent hover:text-blue-600 transition-colors duration-300" data-tab-id="assets" data-subtab="creative">Creative Assets</a>
+                                <a href="#page=tab&tab=assets&subtab=ai" class="subtab-button text-gray-500 text-md font-semibold py-2 px-4 border-b-2 border-transparent hover:text-blue-600 transition-colors duration-300" data-tab-id="assets" data-subtab="ai">AI Assets</a>
+                            </div>
+                            <div id="assets-programming-content" class="subtab-content hidden grid sm:grid-cols-2 lg:grid-cols-3 gap-8"></div>
+                            <div id="assets-gaming-content" class="subtab-content hidden grid sm:grid-cols-2 lg:grid-cols-3 gap-8"></div>
+                            <div id="assets-creative-content" class="subtab-content hidden grid sm:grid-cols-2 lg:grid-cols-3 gap-8"></div>
+                            <div id="assets-ai-content" class="subtab-content hidden grid sm:grid-cols-2 lg:grid-cols-3 gap-8"></div>
+                        </div>
+                        <div id="ai" class="tab-content hidden grid sm:grid-cols-2 lg:grid-cols-3 gap-8"></div>
+                        <div id="books" class="tab-content hidden grid sm:grid-cols-2 lg:grid-cols-3 gap-8"></div>
+                    </section>
+                    <section id="what-youll-find-bottom" class="mt-10 mb-10 text-center">
+                        <h2 class="text-3xl font-bold text-gray-800 dark:text-white mb-2">What You'll Find Here</h2>
+                        <p class="text-gray-600 dark:text-gray-400 mb-6">Explore our huge library of premium courses, software, games, and assets. All for free!</p>
+                        <div class="grid md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-6 gap-6 text-center">
+                            <div class="p-6 bg-white dark:bg-gray-800 rounded-xl shadow-md flex flex-col items-center">
+                                <span class="text-5xl mb-4">🎓</span>
+                                <h3 class="text-xl font-semibold mb-2">Premium Courses</h3>
+                                <p class="text-gray-600 dark:text-gray-400">In design, programming, AI & more — 100% free.</p>
+                            </div>
+                            <div class="p-6 bg-white dark:bg-gray-800 rounded-xl shadow-md flex flex-col items-center">
+                                <span class="text-5xl mb-4">🎮</span>
+                                <h3 class="text-xl font-semibold mb-2">Full Games</h3>
+                                <p class="text-gray-600 dark:text-gray-400">For PC & mobile, unlocked and ready to play.</p>
+                            </div>
+                            <div class="p-6 bg-white dark:bg-gray-800 rounded-xl shadow-md flex flex-col items-center">
+                                <span class="text-5xl mb-4">🛠</span>
+                                <h3 class="text-xl font-semibold mb-2">Pro Software</h3>
+                                <p class="text-gray-600 dark:text-gray-400">Like Photoshop, Premiere, Filmora, and more.</p>
+                            </div>
+                            <div class="p-6 bg-white dark:bg-gray-800 rounded-xl shadow-md flex flex-col items-center">
+                                <span class="text-5xl mb-4">🤖</span>
+                                <h3 class="text-xl font-semibold mb-2">AI Tools & Apps</h3>
+                                <p class="text-gray-600 dark:text-gray-400">Secret AI tools, automation scripts, and paid apps wi</p>
+                            </div>
+                            <div class="p-6 bg-white dark:bg-gray-800 rounded-xl shadow-md flex flex-col items-center">
+                                <span class="text-5xl mb-4">📂</span>
+                                <h3 class="text-xl font-semibold mb-2">Exclusive Assets</h3>
+                                <p class="text-gray-600 dark:text-gray-400">Mods, presets, scripts, and other valuable files.</p>
+                            </div>
+                            <div class="p-6 bg-white dark:bg-gray-800 rounded-xl shadow-md flex flex-col items-center">
+                                <span class="text-5xl mb-4">📚</span>
+                                <h3 class="text-xl font-semibold mb-2">Premium Books</h3>
+                                <p class="text-gray-600 dark:text-gray-400">On business, programming, self-help, and more.</p>
+                            </div>
+                        </div>
+                    </section>
+                    <section id="how-it-works-bottom" class="mb-10 p-8 bg-white dark:bg-gray-800 rounded-xl shadow-md">
+                        <h2 class="text-3xl font-bold text-[#1e88e5] text-center mb-6">How It Works:</h2>
+                        <ol class="list-none space-y-6">
+                            <li class="flex items-start">
+                                <div class="w-10 h-10 flex-shrink-0 bg-[#1e88e5] text-white rounded-full flex items-center justify-center text-lg font-bold">1</div>
+                                <div class="ml-4">
+                                    <p class="text-lg font-semibold">Choose your desired file or resource.</p>
+                                </div>
+                            </li>
+                            <li class="flex items-start">
+                                <div class="w-10 h-10 flex-shrink-0 bg-[#1e88e5] text-white rounded-full flex items-center justify-center text-lg font-bold">2</div>
+                                <div class="ml-4">
+                                    <p class="text-lg font-semibold">Click the download link.</p>
+                                </div>
+                            </li>
+                            <li class="flex items-start">
+                                <div class="w-10 h-10 flex-shrink-0 bg-[#1e88e5] text-white rounded-full flex items-center justify-center text-lg font-bold">3</div>
+                                <div class="ml-4">
+                                    <p class="text-lg font-semibold">Complete a quick verification (to protect links).</p>
+                                </div>
+                            </li>
+                            <li class="flex items-start">
+                                <div class="w-10 h-10 flex-shrink-0 bg-[#1e88e5] text-white rounded-full flex items-center justify-center text-lg font-bold">4</div>
+                                <div class="ml-4">
+                                    <p class="text-lg font-semibold">Download and enjoy your content!</p>
+                                </div>
+                            </li>
+                        </ol>
+                        <p class="text-center text-sm text-gray-500 dark:text-gray-400 mt-6">* We use link protection to keep the platform 100% free and running. Thanks for your support! 🙏</p>
+                    </section>
+                </div>
+            </div>
+
+            <div id="details-page" class="hidden fixed inset-0 z-40 bg-white dark:bg-[#0d1117] overflow-y-auto">
+                <main class="container mx-auto px-4 py-8 max-w-5xl">
+                    <button id="back-to-home-btn" class="flex items-center text-blue-500 hover:text-blue-600 dark:text-blue-400 dark:hover:text-blue-500 mb-6">
+                        <svg class="h-5 w-5 mr-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7" />
+                        </svg>
+                        Back to Library
+                    </button>
+                    <div id="item-details" class="bg-white dark:bg-[#161b22] rounded-xl shadow-lg p-8">
+                        </div>
+                </main>
+            </div>
+            
+            <div id="locker-page" class="hidden fixed inset-0 bg-white dark:bg-gray-900 z-50 flex items-center justify-center p-6 transition-colors duration-300">
+                <div class="max-w-xl mx-auto text-center p-8 bg-gray-50 dark:bg-gray-800 rounded-xl shadow-lg">
+                    <div class="w-16 h-16 bg-[#1e88e5] text-white rounded-full flex items-center justify-center mx-auto mb-6">
+                        <span class="text-4xl">🔒</span>
+                    </div>
+                    <h2 class="text-3xl font-bold text-gray-800 dark:text-white mb-4">Complete a Quick Verification</h2>
+                    <p class="text-lg text-gray-600 dark:text-gray-400 mb-6">The download link for <span id="locker-item-title" class="font-bold text-blue-600 dark:text-blue-400"></span> is locked to protect our links. To proceed, please complete one quick offer from our partners below.</p>
+                    <div class="p-6 bg-gray-100 dark:bg-gray-700 rounded-xl shadow-inner mb-6 text-left">
+                        <div class="text-gray-700 dark:text-gray-300">
+                            <h4 class="font-bold text-lg mb-3 text-blue-600 dark:text-blue-400">How to Get Your Download Link:</h4>
+                            <ol class="list-decimal list-inside space-y-2">
+                                <li>
+                                    <span class="font-semibold">Start the Offer:</span> Click the green "Complete Offer" button to open the task in a new tab.
+                                </li>
+                                <li>
+                                    <span class="font-semibold">Complete the Task:</span> You just need to complete the offer by either submitting your email or downloading a free app.
+                                </li>
+                                <li>
+                                    <span class="font-semibold">Get Your Download:</span> Once the offer is fully completed, return to this page. The download button will unlock, giving you access to your file.
+                                </li>
+                            </ol>
+                        </div>
+                    </div>
+                    <a id="cpa-offer-link" href="#" target="_blank" class="block w-full bg-[#22c55e] text-white font-bold py-4 px-12 rounded-full text-lg hover:bg-[#16a34a] transition-transform transform hover:scale-105 duration-300 mb-4">
+                        Complete Offer
+                    </a>
+                    <button id="download-redirect-button" class="hidden w-full bg-blue-500 text-white font-bold py-4 px-12 rounded-full text-lg hover:bg-blue-600 transition-colors duration-300">
+                        I've Completed the Offer, Take Me to My Download
+                    </button>
+                    <p id="offer-status-text" class="text-sm text-gray-500 dark:text-gray-400 mt-4">
+                        <span id="verification-text">The offer link will open in a new tab.</span>
+                        <br>
+                        <span id="return-text">Complete the offer and return to this page.</span>
+                    </p>
+                    <button id="close-locker-btn" class="mt-4 text-sm text-gray-500 hover:text-gray-700 dark:hover:text-gray-300">Cancel</button>
+                </div>
+            </div>
+            
+            <footer class="container mx-auto px-4 py-8 max-w-5xl text-center">
+                <h3 class="text-xl font-bold text-gray-800 dark:text-white">Follow Us</h3>
+                <div class="flex flex-col sm:flex-row justify-center items-center space-y-4 sm:space-y-0 sm:space-x-6 mb-4">
+                    <a href="https://www.tiktok.com/@allyouneed.free?_t=ZT-8yd9qdAsvaB&_r=1" target="_blank" rel="noopener noreferrer" class="p-3 rounded-full bg-[#1e88e5] text-white hover:bg-[#1565c0] transition-colors duration-300 shadow-md">
+                        <svg class="h-6 w-6" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg" fill="currentColor">
+                            <path d="M223.3,64.2c-2.4-9.3-10-16.7-19.4-19.4C200.7,42.4,128,42.4,128,42.4s-72.7,0-81.9,2.4c-9.4,2.7-17,10.1-19.4,19.4C24.8,75.4,24.8,128,24.8,128s0,52.6,2.4,63.8c2.4,9.3,10,16.7,19.4,19.4c9.2,2.4,81.9,2.4,81.9,2.4s72.7,0,81.9-2.4c9.4-2.7,17-10.1,19.4-19.4c2.4-11.2,2.4-63.8,2.4-63.8zM102,159.2V96.8l54.4,31.2L102,159.2z"/>
+                        </svg>
+                    </a>
+                    <a href="https://t.me/freeallyouneed" target="_blank" rel="noopener noreferrer" class="p-3 rounded-full bg-[#1e88e5] text-white hover:bg-[#1565c0] transition-colors duration-300 shadow-md">
+                        <svg class="h-6 w-6" viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg" fill="currentColor">
+                            <path d="M120 0C53.7 0 0 53.7 0 120s53.7 120 120 120 120-53.7 120-120S186.3 0 120 0zm58.4 80.3l-19.6 92.5c-1.5 6.8-5.6 8.5-11.2 5.3l-31-22.8-15 14.4c-1.7 1.7-3.1 3.1-6.3 3.1l2.3-32.9 59.9-54c2.6-2.3-0.6-3.7-4-1.4L83.2 130.3l-31.7-9.9c-6.9-2.2-7-6.9 1.4-10.2l124-47.9c5.7-2.1 10.6 1.4 8.5 9z"/>
+                        </svg>
+                    </a>
+                    <a href="https://www.youtube.com/@allyouneed_free" target="_blank" rel="noopener noreferrer" class="p-3 rounded-full bg-[#1e88e5] text-white hover:bg-[#1565c0] transition-colors duration-300 shadow-md">
+                        <svg class="h-6 w-6" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg" fill="currentColor">
+                            <path d="M229.3,64.2c-2.4-9.3-10-16.7-19.4-19.4C200.7,42.4,128,42.4,128,42.4s-72.7,0-81.9,2.4c-9.4,2.7-17,10.1-19.4,19.4C24.8,75.4,24.8,128,24.8,128s0,52.6,2.4,63.8c2.4,9.3,10,16.7,19.4,19.4c9.2,2.4,81.9,2.4,81.9,2.4s72.7,0,81.9-2.4c9.4-2.7,17-10.1,19.4-19.4c2.4-11.2,2.4-63.8,2.4-63.8zM102,159.2V96.8l54.4,31.2L102,159.2z"/>
+                        </svg>
+                    </a>
+                    <a href="https://www.facebook.com/YOUR_FACEBOOK_LINK_HERE" target="_blank" rel="noopener noreferrer" class="p-3 rounded-full bg-[#1e88e5] text-white hover:bg-[#1565c0] transition-colors duration-300 shadow-md">
+                        <svg class="h-6 w-6" viewBox="0 0 320 512" xmlns="http://www.w3.org/2000/svg" fill="currentColor">
+                            <path d="M279.14 288l14.22-92.66h-88.91v-60.13c0-25.35 12.42-50.06 52.24-50.06h40.42V6.26S293.33 0 262.64 0c-73.14 0-121.36 44.38-121.36 124.72v70.62H86.41V288h54.87v224h89.59V288z"/>
+                        </svg>
+                    </a>
+                </div>
+                <p class="text-sm">© 2025 AllYouNeed Free — Built for sharing knowledge and tools freely.</p>
+            </footer>
+        </div>
+    <script src="script.js"></script>
+</body>
+</html>
